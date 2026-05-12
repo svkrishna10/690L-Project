@@ -1,0 +1,113 @@
+{
+  "video": "bouncing (1).mp4",
+  "intervention_text": "what if the ball were a metal sphere from frame 20?",
+  "tracking": {
+    "num_frames": 150,
+    "fps": 25.0,
+    "frame_stride": 1
+  },
+  "camera": {
+    "width": 2160.0,
+    "height": 4096.0,
+    "f": 4096.0,
+    "cx": 1080.0,
+    "cy": 2048.0,
+    "fps": 25.0,
+    "dt": 0.04,
+    "depth_scale_factor": 4.154610668617825
+  },
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 1.0,
+    "scale_factor": 4.154610668617825,
+    "approx_total_relative_scale_error_bound": 0.1
+  },
+  "properties": {
+    "material": "a basketball",
+    "material_confidence": 0.935546875,
+    "density_kg_m3": 125.0,
+    "radius_m": 0.12,
+    "mass_kg": 0.9047786842338603,
+    "friction_mu": 0.699999988079071,
+    "restitution_e": 0.7599999904632568,
+    "fit_loss": 16.267940521240234,
+    "mu_prior_bounds": [
+      0.385,
+      1.065
+    ],
+    "restitution_prior_bounds": [
+      0.41800000000000004,
+      0.98
+    ],
+    "visual_path": "outputs/bouncing_1_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 20,
+    "property": "material",
+    "operation": "set",
+    "value": "a metal sphere",
+    "confidence": 1.0,
+    "rationale": "User specified material 'a metal sphere' for 'the ball' starting from frame 20."
+  },
+  "state_vector_at_branch": {
+    "x_T": [
+      -0.32900509238243103,
+      -0.2310163825750351,
+      5.179388999938965
+    ],
+    "v_T": [
+      -0.15967431664466858,
+      -2.342641592025757,
+      0.8218269944190979
+    ],
+    "omega_T": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m": 0.9047786842338603,
+    "mu": 0.699999988079071,
+    "e": 0.7599999904632568
+  },
+  "modified_state": {
+    "mass": 56.45818989619288,
+    "density": 7800.0,
+    "radius": 0.12,
+    "mu": 0.22,
+    "restitution": 0.45,
+    "material": "a metal sphere",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "initial_state": {
+    "mass": 0.9047786842338603,
+    "density": 125.0,
+    "radius": 0.12,
+    "mu": 0.699999988079071,
+    "restitution": 0.7599999904632568,
+    "material": "a basketball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 250.0,
+  "overlay_mode": "3D projection via inverse Eq. (2)",
+  "proposal_alignment": {
+    "sam2_tracking": true,
+    "depth_anything_v2_lift": true,
+    "clip_material_prior": true,
+    "gemini_or_typed_parser": true,
+    "warp_rollout_required": true,
+    "inverse_eq2_overlay": true
+  },
+  "artifacts": {
+    "tracking": "outputs/bouncing_1_Phase_2_Tracking.png",
+    "depth_map": "outputs/bouncing_1_Phase_3_Depth_Map.png",
+    "trajectory_3d": "outputs/bouncing_1_Phase_3_Trajectory.png",
+    "material": "outputs/bouncing_1_Phase_4_Material_Classification.png",
+    "rollout": "outputs/bouncing_1_Phase_5_Counterfactual_Rollout.png",
+    "overlay_frame": "outputs/bouncing_1_Phase_6_Overlay_Frame.png",
+    "overlay_video": "outputs/bouncing_1_PhysicsFork_overlay.mp4"
+  }
+}

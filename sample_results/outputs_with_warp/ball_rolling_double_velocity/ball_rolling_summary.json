@@ -1,0 +1,113 @@
+{
+  "video": "ball_rolling.mp4",
+  "intervention_text": "what if the ball moved twice as fast from frame 40?",
+  "tracking": {
+    "num_frames": 221,
+    "fps": 30.0,
+    "frame_stride": 1
+  },
+  "camera": {
+    "width": 1920.0,
+    "height": 1080.0,
+    "f": 1920.0,
+    "cx": 960.0,
+    "cy": 540.0,
+    "fps": 30.0,
+    "dt": 0.03333333333333333,
+    "depth_scale_factor": 1.3720361870305593
+  },
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 1.0,
+    "scale_factor": 1.3720361870305593,
+    "approx_total_relative_scale_error_bound": 0.1
+  },
+  "properties": {
+    "material": "a basketball",
+    "material_confidence": 0.98046875,
+    "density_kg_m3": 125.0,
+    "radius_m": 0.12,
+    "mass_kg": 0.9047786842338603,
+    "friction_mu": 0.699999988079071,
+    "restitution_e": 0.7599999904632568,
+    "fit_loss": 3.031893014907837,
+    "mu_prior_bounds": [
+      0.385,
+      1.065
+    ],
+    "restitution_prior_bounds": [
+      0.41800000000000004,
+      0.98
+    ],
+    "visual_path": "outputs/ball_rolling_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 40,
+    "property": "velocity",
+    "operation": "multiply",
+    "value": 2,
+    "confidence": 0.95,
+    "rationale": "User explicitly requested 'twice as fast' for 'velocity' starting 'from frame 40'."
+  },
+  "state_vector_at_branch": {
+    "x_T": [
+      -0.05364289507269859,
+      0.04575506970286369,
+      0.9431284070014954
+    ],
+    "v_T": [
+      -0.08920956403017044,
+      0.0006971526308916509,
+      0.08598899096250534
+    ],
+    "omega_T": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m": 0.9047786842338603,
+    "mu": 0.699999988079071,
+    "e": 0.7599999904632568
+  },
+  "modified_state": {
+    "mass": 0.9047786842338603,
+    "density": 125.0,
+    "radius": 0.12,
+    "mu": 0.699999988079071,
+    "restitution": 0.7599999904632568,
+    "material": "a basketball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "initial_state": {
+    "mass": 0.9047786842338603,
+    "density": 125.0,
+    "radius": 0.12,
+    "mu": 0.699999988079071,
+    "restitution": 0.7599999904632568,
+    "material": "a basketball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 240.0,
+  "overlay_mode": "3D projection via inverse Eq. (2)",
+  "proposal_alignment": {
+    "sam2_tracking": true,
+    "depth_anything_v2_lift": true,
+    "clip_material_prior": true,
+    "gemini_or_typed_parser": true,
+    "warp_rollout_required": true,
+    "inverse_eq2_overlay": true
+  },
+  "artifacts": {
+    "tracking": "outputs/ball_rolling_Phase_2_Tracking.png",
+    "depth_map": "outputs/ball_rolling_Phase_3_Depth_Map.png",
+    "trajectory_3d": "outputs/ball_rolling_Phase_3_Trajectory.png",
+    "material": "outputs/ball_rolling_Phase_4_Material_Classification.png",
+    "rollout": "outputs/ball_rolling_Phase_5_Counterfactual_Rollout.png",
+    "overlay_frame": "outputs/ball_rolling_Phase_6_Overlay_Frame.png",
+    "overlay_video": "outputs/ball_rolling_PhysicsFork_overlay.mp4"
+  }
+}

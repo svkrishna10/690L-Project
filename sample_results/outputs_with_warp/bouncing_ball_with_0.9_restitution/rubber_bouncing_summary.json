@@ -1,0 +1,113 @@
+{
+  "video": "rubber_bouncing.mp4",
+  "intervention_text": "what if the ball were 0.9x as bouncy from frame 20?",
+  "tracking": {
+    "num_frames": 151,
+    "fps": 30.18189086548071,
+    "frame_stride": 1
+  },
+  "camera": {
+    "width": 1258.0,
+    "height": 710.0,
+    "f": 1258.0,
+    "cx": 629.0,
+    "cy": 355.0,
+    "fps": 30.18189086548071,
+    "dt": 0.03313245033112583,
+    "depth_scale_factor": 1.0
+  },
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 0.0,
+    "scale_factor": 1.0,
+    "approx_total_relative_scale_error_bound": 0.35
+  },
+  "properties": {
+    "material": "a rubber ball",
+    "material_confidence": 0.5107421875,
+    "density_kg_m3": 1100.0,
+    "radius_m": 0.15107077388581486,
+    "mass_kg": 15.886296223418475,
+    "friction_mu": 0.800000011920929,
+    "restitution_e": 0.7857617708722747,
+    "fit_loss": 7.7194061279296875,
+    "mu_prior_bounds": [
+      0.44000000000000006,
+      1.21
+    ],
+    "restitution_prior_bounds": [
+      0.42900000000000005,
+      0.98
+    ],
+    "visual_path": "outputs/rubber_bouncing_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 20,
+    "property": "restitution",
+    "operation": "multiply",
+    "value": 0.9,
+    "confidence": 1.0,
+    "rationale": "Identified 'the ball' as object 1, '0.9x as bouncy' as restitution multiply 0.9, and 'from frame 20' as branch_frame 20."
+  },
+  "state_vector_at_branch": {
+    "x_T": [
+      -0.3315518796443939,
+      -0.37743720412254333,
+      1.821235179901123
+    ],
+    "v_T": [
+      0.5216377377510071,
+      -0.38112208247184753,
+      -0.22611191868782043
+    ],
+    "omega_T": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m": 15.886296223418475,
+    "mu": 0.800000011920929,
+    "e": 0.7857617708722747
+  },
+  "modified_state": {
+    "mass": 15.886296223418475,
+    "density": 1100.0,
+    "radius": 0.15107077388581486,
+    "mu": 0.800000011920929,
+    "restitution": 0.7071855937850473,
+    "material": "a rubber ball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "initial_state": {
+    "mass": 15.886296223418475,
+    "density": 1100.0,
+    "radius": 0.15107077388581486,
+    "mu": 0.800000011920929,
+    "restitution": 0.7857617708722747,
+    "material": "a rubber ball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 241.45512692384568,
+  "overlay_mode": "3D projection via inverse Eq. (2)",
+  "proposal_alignment": {
+    "sam2_tracking": true,
+    "depth_anything_v2_lift": true,
+    "clip_material_prior": true,
+    "gemini_or_typed_parser": true,
+    "warp_rollout_required": true,
+    "inverse_eq2_overlay": true
+  },
+  "artifacts": {
+    "tracking": "outputs/rubber_bouncing_Phase_2_Tracking.png",
+    "depth_map": "outputs/rubber_bouncing_Phase_3_Depth_Map.png",
+    "trajectory_3d": "outputs/rubber_bouncing_Phase_3_Trajectory.png",
+    "material": "outputs/rubber_bouncing_Phase_4_Material_Classification.png",
+    "rollout": "outputs/rubber_bouncing_Phase_5_Counterfactual_Rollout.png",
+    "overlay_frame": "outputs/rubber_bouncing_Phase_6_Overlay_Frame.png",
+    "overlay_video": "outputs/rubber_bouncing_PhysicsFork_overlay.mp4"
+  }
+}

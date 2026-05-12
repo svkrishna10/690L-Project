@@ -1,0 +1,53 @@
+{
+  "metric_type": "no_baseline_demo_self_divergence",
+  "important_note": "These are not benchmark accuracy scores. They compare the simulated counterfactual to the observed factual branch because no ground-truth counterfactual/property/depth baseline was provided.",
+  "demo_self_divergence_ADE_FDE_m": {
+    "ADE": 0.6527170538902283,
+    "FDE": 1.4172247648239136
+  },
+  "mean_counterfactual_divergence_m": 0.6527170538902283,
+  "median_counterfactual_divergence_m": 0.5880448818206787,
+  "max_counterfactual_divergence_m": 2.0284714698791504,
+  "final_counterfactual_divergence_m": 1.4172247648239136,
+  "divergence_at_1s_m": 0.8132559657096863,
+  "divergence_at_2s_m": 0.5195989012718201,
+  "num_valid_metric_frames": 126,
+  "fps": 30.18189086548071,
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 0.0,
+    "scale_factor": 1.0,
+    "approx_total_relative_scale_error_bound": 0.35
+  },
+  "estimated_properties": {
+    "material": "a rubber ball",
+    "material_confidence": 0.51513671875,
+    "density_kg_m3": 1100.0,
+    "radius_m": 0.14923468758078182,
+    "mass_kg": 15.31407030914807,
+    "friction_mu": 0.800000011920929,
+    "restitution_e": 0.8016791333077922,
+    "fit_loss": 7.726356506347656,
+    "mu_prior_bounds": [
+      0.44000000000000006,
+      1.21
+    ],
+    "restitution_prior_bounds": [
+      0.42900000000000005,
+      0.98
+    ],
+    "visual_path": "outputs/rubber_bouncing_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 25,
+    "property": "gravity",
+    "operation": "set",
+    "value": 1.62,
+    "confidence": 1.0,
+    "rationale": "'on the moon' maps to gravity set 1.62, frame explicitly specified."
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 241.45512692384568,
+  "overlay_mode": "3D projection via inverse Eq. (2)"
+}

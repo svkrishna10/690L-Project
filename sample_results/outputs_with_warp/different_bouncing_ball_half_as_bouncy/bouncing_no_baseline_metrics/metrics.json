@@ -1,0 +1,53 @@
+{
+  "metric_type": "no_baseline_demo_self_divergence",
+  "important_note": "These are not benchmark accuracy scores. They compare the simulated counterfactual to the observed factual branch because no ground-truth counterfactual/property/depth baseline was provided.",
+  "demo_self_divergence_ADE_FDE_m": {
+    "ADE": 2.6327781677246094,
+    "FDE": 2.678551435470581
+  },
+  "mean_counterfactual_divergence_m": 2.6327781677246094,
+  "median_counterfactual_divergence_m": 2.929595470428467,
+  "max_counterfactual_divergence_m": 3.3929476737976074,
+  "final_counterfactual_divergence_m": 2.678551435470581,
+  "divergence_at_1s_m": 1.7322062253952026,
+  "divergence_at_2s_m": 3.165799140930176,
+  "num_valid_metric_frames": 130,
+  "fps": 25.0,
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 1.0,
+    "scale_factor": 4.154610668617825,
+    "approx_total_relative_scale_error_bound": 0.1
+  },
+  "estimated_properties": {
+    "material": "a basketball",
+    "material_confidence": 0.935546875,
+    "density_kg_m3": 125.0,
+    "radius_m": 0.12,
+    "mass_kg": 0.9047786842338603,
+    "friction_mu": 0.699999988079071,
+    "restitution_e": 0.7599999904632568,
+    "fit_loss": 16.267940521240234,
+    "mu_prior_bounds": [
+      0.385,
+      1.065
+    ],
+    "restitution_prior_bounds": [
+      0.41800000000000004,
+      0.98
+    ],
+    "visual_path": "outputs/bouncing_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 20,
+    "property": "restitution",
+    "operation": "multiply",
+    "value": 0.5,
+    "confidence": 0.95,
+    "rationale": "Matched 'half as bouncy' to restitution multiply 0.5, and 'from frame 20' to branch_frame."
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 250.0,
+  "overlay_mode": "3D projection via inverse Eq. (2)"
+}

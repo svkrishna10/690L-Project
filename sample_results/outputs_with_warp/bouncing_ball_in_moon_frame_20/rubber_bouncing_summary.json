@@ -1,0 +1,113 @@
+{
+  "video": "rubber_bouncing.mp4",
+  "intervention_text": "what if it were on the moon from frame 20?",
+  "tracking": {
+    "num_frames": 151,
+    "fps": 30.18189086548071,
+    "frame_stride": 1
+  },
+  "camera": {
+    "width": 1258.0,
+    "height": 710.0,
+    "f": 1258.0,
+    "cx": 629.0,
+    "cy": 355.0,
+    "fps": 30.18189086548071,
+    "dt": 0.03313245033112583,
+    "depth_scale_factor": 1.0
+  },
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 0.0,
+    "scale_factor": 1.0,
+    "approx_total_relative_scale_error_bound": 0.35
+  },
+  "properties": {
+    "material": "a rubber ball",
+    "material_confidence": 0.51513671875,
+    "density_kg_m3": 1100.0,
+    "radius_m": 0.14923468758078182,
+    "mass_kg": 15.31407030914807,
+    "friction_mu": 0.800000011920929,
+    "restitution_e": 0.8016791333077922,
+    "fit_loss": 7.726356506347656,
+    "mu_prior_bounds": [
+      0.44000000000000006,
+      1.21
+    ],
+    "restitution_prior_bounds": [
+      0.42900000000000005,
+      0.98
+    ],
+    "visual_path": "outputs/rubber_bouncing_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 20,
+    "property": "gravity",
+    "operation": "set",
+    "value": 1.62,
+    "confidence": 0.9,
+    "rationale": "Mapping 'on the moon' to gravity set 1.62 and extracted branch_frame 20."
+  },
+  "state_vector_at_branch": {
+    "x_T": [
+      -0.33149927854537964,
+      -0.37751567363739014,
+      1.8208633661270142
+    ],
+    "v_T": [
+      0.5214877724647522,
+      -0.3804405927658081,
+      -0.2259288877248764
+    ],
+    "omega_T": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m": 15.31407030914807,
+    "mu": 0.800000011920929,
+    "e": 0.8016791333077922
+  },
+  "modified_state": {
+    "mass": 15.31407030914807,
+    "density": 1100.0,
+    "radius": 0.14923468758078182,
+    "mu": 0.800000011920929,
+    "restitution": 0.8016791333077922,
+    "material": "a rubber ball",
+    "gravity_y": 1.62,
+    "removed": false
+  },
+  "initial_state": {
+    "mass": 15.31407030914807,
+    "density": 1100.0,
+    "radius": 0.14923468758078182,
+    "mu": 0.800000011920929,
+    "restitution": 0.8016791333077922,
+    "material": "a rubber ball",
+    "gravity_y": 9.81,
+    "removed": false
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 241.45512692384568,
+  "overlay_mode": "3D projection via inverse Eq. (2)",
+  "proposal_alignment": {
+    "sam2_tracking": true,
+    "depth_anything_v2_lift": true,
+    "clip_material_prior": true,
+    "gemini_or_typed_parser": true,
+    "warp_rollout_required": true,
+    "inverse_eq2_overlay": true
+  },
+  "artifacts": {
+    "tracking": "outputs/rubber_bouncing_Phase_2_Tracking.png",
+    "depth_map": "outputs/rubber_bouncing_Phase_3_Depth_Map.png",
+    "trajectory_3d": "outputs/rubber_bouncing_Phase_3_Trajectory.png",
+    "material": "outputs/rubber_bouncing_Phase_4_Material_Classification.png",
+    "rollout": "outputs/rubber_bouncing_Phase_5_Counterfactual_Rollout.png",
+    "overlay_frame": "outputs/rubber_bouncing_Phase_6_Overlay_Frame.png",
+    "overlay_video": "outputs/rubber_bouncing_PhysicsFork_overlay.mp4"
+  }
+}

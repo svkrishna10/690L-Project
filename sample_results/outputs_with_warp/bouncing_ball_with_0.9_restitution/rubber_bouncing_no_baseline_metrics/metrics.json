@@ -1,0 +1,53 @@
+{
+  "metric_type": "no_baseline_demo_self_divergence",
+  "important_note": "These are not benchmark accuracy scores. They compare the simulated counterfactual to the observed factual branch because no ground-truth counterfactual/property/depth baseline was provided.",
+  "demo_self_divergence_ADE_FDE_m": {
+    "ADE": 1.0128127336502075,
+    "FDE": 0.851336658000946
+  },
+  "mean_counterfactual_divergence_m": 1.0128127336502075,
+  "median_counterfactual_divergence_m": 1.0193194150924683,
+  "max_counterfactual_divergence_m": 1.7145025730133057,
+  "final_counterfactual_divergence_m": 0.851336658000946,
+  "divergence_at_1s_m": 0.6423460841178894,
+  "divergence_at_2s_m": 1.0540497303009033,
+  "num_valid_metric_frames": 131,
+  "fps": 30.18189086548071,
+  "scale_uncertainty": {
+    "focal_length_relative_error_bound": 0.1,
+    "object_size_calibrated": 0.0,
+    "scale_factor": 1.0,
+    "approx_total_relative_scale_error_bound": 0.35
+  },
+  "estimated_properties": {
+    "material": "a rubber ball",
+    "material_confidence": 0.5107421875,
+    "density_kg_m3": 1100.0,
+    "radius_m": 0.15107077388581486,
+    "mass_kg": 15.886296223418475,
+    "friction_mu": 0.800000011920929,
+    "restitution_e": 0.7857617708722747,
+    "fit_loss": 7.7194061279296875,
+    "mu_prior_bounds": [
+      0.44000000000000006,
+      1.21
+    ],
+    "restitution_prior_bounds": [
+      0.42900000000000005,
+      0.98
+    ],
+    "visual_path": "outputs/rubber_bouncing_Phase_4_Material_Classification.png"
+  },
+  "intervention": {
+    "object_id": 1,
+    "branch_frame": 20,
+    "property": "restitution",
+    "operation": "multiply",
+    "value": 0.9,
+    "confidence": 1.0,
+    "rationale": "Identified 'the ball' as object 1, '0.9x as bouncy' as restitution multiply 0.9, and 'from frame 20' as branch_frame 20."
+  },
+  "simulation_backend": "warp:cuda",
+  "simulation_hz": 241.45512692384568,
+  "overlay_mode": "3D projection via inverse Eq. (2)"
+}
